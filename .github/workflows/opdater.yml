@@ -1,0 +1,66 @@
+# Henter nye tilbud, vurderer dem, gemmer prishistorik og udgiver siden.
+# Kører automatisk mandag, onsdag og lørdag kl. 05:30 dansk vintertid (04:30 UTC),
+# så nye aviser kommer med kort efter, at kæderne udgiver dem.
+# Kør manuelt: fanen "Actions" -> "Opdater tilbud" -> "Run workflow".
+name: Opdater tilbud
+
+on:
+  schedule:
+    - cron: "30 4 * * 1,3,6"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["docs/**"]   # når du selv ændrer siden: udgiv igen uden at hente nyt
+
+permissions:
+  contents: write   # gemme ny prishistorik i repoet
+  pages: write      # udgive siden
+  id-token: write
+
+concurrency:
+  group: opdater
+  cancel-in-progress: false
+
+jobs:
+  opdater:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Hent og vurdér tilbud
+        if: github.event_name != 'push'
+        run: python scraper/run_weekly.py
+
+      - name: Gem ny data og prishistorik i repoet
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/history data/stores_all.json docs/data
+          if git diff --cached --quiet; then
+            echo "Ingen ændringer."
+          else
+            git commit -m "Opdater tilbud $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  udgiv:
+    needs: opdater
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
