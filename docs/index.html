@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#14532d">
+<title>Tilbudsjagt</title>
+<link rel="icon" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Tilbudsjagt">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://image-transformer-api.tjek.com">
+<link rel="stylesheet" href="style.css?v=14">
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <h1 id="home" role="button" tabindex="0">🛒 Tilbudsjagt</h1>
+    <div class="topbtns">
+      <button class="iconbtn" id="tab-list" aria-label="Indkøbsliste">🧾 <span id="list-count" class="pill">0</span></button>
+      <button class="iconbtn" id="menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- Menu i højre side -->
+<div id="drawer" class="drawer" hidden>
+  <div class="drawer-bg" data-drawer-close></div>
+  <nav class="drawer-panel" aria-label="Menu">
+    <button class="sheet-x" data-drawer-close aria-label="Luk menu">✕</button>
+    <p class="drawer-title">Menu</p>
+    <button data-view="offers">🏷️ Tilbud</button>
+    <button data-view="list">🧾 Indkøbsliste</button>
+    <button data-view="meals">🍲 Madplan</button>
+    <button data-view="tips">⭐ Mine varer &amp; tips</button>
+    <button data-view="receipts">📷 Mine kvitteringer</button>
+    <button data-view="trends">📈 Pristrends</button>
+    <button data-view="about">🔒 Mine data &amp; privatliv</button>
+  </nav>
+</div>
+
+<main id="view-offers">
+  <!-- Hvor handler du? -->
+  <section id="where" class="panel">
+    <div class="where-sum" id="where-sum" hidden>
+      <span id="where-sum-text"></span>
+      <button class="btn small" id="where-change" type="button">Skift</button>
+    </div>
+    <div id="where-edit">
+    <div class="seg" role="tablist" aria-label="Søg nær et sted eller på en rute">
+      <button id="mode-near" aria-pressed="true">📍 Nær et sted</button>
+      <button id="mode-route" aria-pressed="false">🚲 På vejen</button>
+    </div>
+
+    <form id="near-form" class="where-form">
+      <label class="lbl" for="addr">Adresse eller postnummer</label>
+      <div class="inrow">
+        <input id="addr" placeholder="Fx Vesterbro Torv 1, Aarhus eller 8000" autocomplete="street-address">
+        <button class="btn primary" type="submit">Find</button>
+        <button class="btn icon" type="button" id="btn-gps" title="Brug min placering" aria-label="Brug min placering">◎</button>
+      </div>
+    </form>
+
+    <form id="route-form" class="where-form" hidden>
+      <label class="lbl" for="from">Fra (fx arbejde)</label>
+      <input id="from" placeholder="Adresse eller postnummer">
+      <label class="lbl" for="to">Til (fx hjem)</label>
+      <input id="to" placeholder="Adresse eller postnummer">
+      <div class="inrow">
+        <select id="travel" aria-label="Transport">
+          <option value="bike">🚲 Cykel</option><option value="car">🚗 Bil</option><option value="foot">🚶 Gå</option>
+        </select>
+        <button class="btn primary" type="submit">Find butikker på vejen</button>
+      </div>
+    </form>
+
+    </div>
+    <div class="slider">
+      <label for="radius" id="radius-label">Afstand: 3 km</label>
+      <input type="range" id="radius" min="0" max="20" step="1" value="6">
+    </div>
+    <p id="where-label" class="where-label"></p>
+    <p class="privacy" id="privacy">Postnummer slås op på din telefon. Adresser og ruter slås op hos OpenStreetMap. Intet gemmes hos os.</p>
+  </section>
+
+  <section id="filters" class="panel filters" hidden>
+    <input id="q" type="search" placeholder="Søg, fx kyllingebryst" aria-label="Søg i tilbud" autocomplete="off">
+    <div id="cats" class="chips scroll" aria-label="Kategorier"></div>
+    <div class="row">
+      <label class="check"><input type="checkbox" id="only-good"> Kun gode tilbud</label>
+      <select id="sort" aria-label="Sortér">
+        <option value="best">Bedste tilbud først</option>
+        <option value="unit">Billigst pr. kg/l</option>
+        <option value="price">Laveste pris</option>
+      </select>
+    </div>
+    <details class="chain-picker">
+      <summary>Kæder: <span id="chain-count"></span></summary>
+      <div id="chains" class="chips" aria-label="Kæder"></div>
+    </details>
+    <div id="nearest" class="nearest"></div>
+  </section>
+
+  <p id="status" class="status"></p>
+  <section id="offers" class="grid" aria-live="polite"></section>
+  <button id="more" class="btn wide" hidden>Vis flere</button>
+</main>
+
+<main id="view-list" hidden>
+  <section id="list"></section>
+</main>
+
+<main id="view-meals" hidden><section id="meals"></section></main>
+<main id="view-tips" hidden><section id="tips"></section></main>
+<main id="view-receipts" hidden><section id="receipts"></section></main>
+<main id="view-trends" hidden><section id="trends"></section></main>
+<main id="view-about" hidden><section id="about"></section></main>
+
+<!-- Detaljer om ét tilbud -->
+<div id="sheet" class="sheet" hidden>
+  <div class="sheet-bg" data-close></div>
+  <article class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+    <button class="sheet-x" data-close aria-label="Luk">✕</button>
+    <div id="sheet-body"></div>
+  </article>
+</div>
+
+<footer>
+  <p id="updated"></p>
+  <p>Tilbud og billeder fra <a href="https://etilbudsavis.dk/" rel="noopener">eTilbudsavis.dk</a>. Normalpriser fra Rema 1000's webshop.
+     Adresser © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a>-bidragydere. Ruter: <a href="https://routing.openstreetmap.de/about.html" rel="noopener">FOSSGIS</a>.</p>
+  <p>Vurderingen er automatisk og kan tage fejl – tjek altid prisen i butikken.</p>
+</footer>
+<div id="toast" class="toast" hidden></div>
+<script src="app.js?v=14" defer></script>
+<script src="meals.js?v=14" defer></script>
+<script src="personal.js?v=14" defer></script>
+</body>
+</html>

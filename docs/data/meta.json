@@ -1,0 +1,79 @@
+{
+ "updated": "2026-11-26T13:30+00:00",
+ "week": "2026-W48",
+ "chains": {
+  "netto": {
+   "name": "Netto",
+   "color": "#FFD950"
+  },
+  "foetex": {
+   "name": "Føtex",
+   "color": "#0A3A78"
+  },
+  "bilka": {
+   "name": "Bilka",
+   "color": "#00A3E0"
+  },
+  "rema": {
+   "name": "Rema 1000",
+   "color": "#002D72"
+  },
+  "lidl": {
+   "name": "Lidl",
+   "color": "#0050AA"
+  },
+  "coop365": {
+   "name": "Coop 365",
+   "color": "#00A650"
+  },
+  "kvickly": {
+   "name": "Kvickly",
+   "color": "#E30613"
+  },
+  "superbrugsen": {
+   "name": "SuperBrugsen",
+   "color": "#E2001A"
+  },
+  "brugsen": {
+   "name": "Dagli'Brugsen",
+   "color": "#D6001C"
+  },
+  "meny": {
+   "name": "Meny",
+   "color": "#C8102E"
+  },
+  "spar": {
+   "name": "Spar",
+   "color": "#00843D"
+  },
+  "lovbjerg": {
+   "name": "Løvbjerg",
+   "color": "#E4002B"
+  },
+  "minkobmand": {
+   "name": "Min Købmand",
+   "color": "#E2231A"
+  },
+  "abc": {
+   "name": "ABC Lavpris",
+   "color": "#FFCC00"
+  }
+ },
+ "history_weeks": 1,
+ "counts": {
+  "netto": 385,
+  "foetex": 941,
+  "bilka": 808,
+  "rema": 261,
+  "lidl": 745,
+  "coop365": 140,
+  "kvickly": 525,
+  "superbrugsen": 429,
+  "brugsen": 73,
+  "meny": 309,
+  "spar": 204,
+  "lovbjerg": 0,
+  "minkobmand": 146,
+  "abc": 466
+ }
+}

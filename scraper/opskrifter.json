@@ -1,0 +1,1829 @@
+{
+  "_forklaring": [
+    "Opskriftsbog til madplanen. Alle retter er til 4 personer.",
+    "Ingrediens: [navn, mængde, enhed (g/ml/stk), søgeord i tilbud, søgeord hos Rema 1000, 'basis' hvis man typisk har den]",
+    "Søgeord: adskil med |. Et ord matcher starten af et ord (linse -> linser). =ord matcher kun hele ordet. -ord udelukker.",
+    "Tilføj gerne egne retter – kør så python scraper/run_weekly.py --reuse"
+  ],
+  "retter": [
+    {
+      "id": "dahl",
+      "navn": "Dahl med ris",
+      "tid": 35,
+      "type": "vegetar",
+      "tags": [
+        "indisk",
+        "billig"
+      ],
+      "ing": [
+        [
+          "Røde linser",
+          400,
+          "g",
+          "røde linser|splitlinser|linser|-chips",
+          "splitlinser|røde linser"
+        ],
+        [
+          "Kokosmælk",
+          400,
+          "ml",
+          "kokosmælk",
+          "^kokosmælk$"
+        ],
+        [
+          "Hakkede tomater",
+          400,
+          "g",
+          "hakkede tomater|flåede tomater",
+          "^hakkede tomater$"
+        ],
+        [
+          "Løg",
+          2,
+          "stk",
+          "=løg|gule løg",
+          "^løg$"
+        ],
+        [
+          "Hvidløg",
+          1,
+          "stk",
+          "=hvidløg",
+          "hvidløg i net"
+        ],
+        [
+          "Ingefær",
+          1,
+          "stk",
+          "ingefær|-shot|-lemon|-juice",
+          "ingefær stødt"
+        ],
+        [
+          "Karry / garam masala",
+          1,
+          "stk",
+          "karry|garam|-sild|-salat",
+          "^karry (madras|pulver)|^garam masala|^karry$"
+        ],
+        [
+          "Spinat",
+          300,
+          "g",
+          "spinat|-laks|-tærte|-flødesauce",
+          "spinat"
+        ],
+        [
+          "Basmatiris",
+          400,
+          "g",
+          "basmati*|jasminris|langkornet ris|langkornede ris|ris i kogepose|-cuisine|-grød",
+          "basmati ris"
+        ]
+      ]
+    },
+    {
+      "id": "chili",
+      "navn": "Chili con carne",
+      "tid": 45,
+      "type": "okse",
+      "tags": [
+        "mexicansk"
+      ],
+      "ing": [
+        [
+          "Hakket oksekød",
+          500,
+          "g",
+          "hakket oksekød|hakket okse|oksekød 8|oksekød 14|oksekød 15",
+          "hakket kødkvæg|hakket oksekød|hakket dansk okse"
+        ],
+        [
+          "Kidneybønner",
+          400,
+          "g",
+          "kidneybønner|chilibønner|bønner i chili",
+          "kidneybønner"
+        ],
+        [
+          "Hakkede tomater",
+          800,
+          "g",
+          "hakkede tomater|flåede tomater",
+          "^hakkede tomater$"
+        ],
+        [
+          "Løg",
+          2,
+          "stk",
+          "=løg|gule løg",
+          "^løg$"
+        ],
+        [
+          "Peberfrugt",
+          2,
+          "stk",
+          "peberfrugt",
+          "^(rød |grøn |gul )?peberfrugt(er)?( mix| rød| grøn)?$"
+        ],
+        [
+          "Chili/taco-krydderi",
+          1,
+          "stk",
+          "chili krydderi|taco krydderi|santa maria krydderi",
+          "taco spice|chili"
+        ],
+        [
+          "Ris",
+          400,
+          "g",
+          "basmati*|jasminris|langkornet ris|langkornede ris|ris i kogepose|-cuisine|-grød",
+          "basmati ris"
+        ]
+      ]
+    },
+    {
+      "id": "bolognese",
+      "navn": "Pasta med kødsovs (bolognese)",
+      "tid": 40,
+      "type": "okse",
+      "tags": [
+        "italiensk",
+        "børnevenlig"
+      ],
+      "ing": [
+        [
+          "Hakket oksekød",
+          500,
+          "g",
+          "hakket oksekød|hakket okse|oksekød 8|oksekød 14|oksekød 15",
+          "hakket kødkvæg|hakket oksekød|hakket dansk okse"
+        ],
+        [
+          "Spaghetti",
+          500,
+          "g",
+          "spaghetti|-sauce",
+          "^spaghetti\\b"
+        ],
+        [
+          "Hakkede tomater",
+          800,
+          "g",
+          "hakkede tomater|flåede tomater",
+          "^hakkede tomater$"
+        ],
+        [
+          "Løg",
+          1,
+          "stk",
+          "=løg|gule løg",
+          "^løg$"
+        ],
+        [
+          "Gulerødder",
+          300,
+          "g",
+          "gulerød",
+          "^gulerødder"
+        ],
+        [
+          "Tomatpuré",
+          1,
+          "stk",
+          "tomatpuré|tomatpure",
+          "tomatpuré"
+        ],
+        [
+          "Revet ost",
+          150,
+          "g",
+          "revet ost|revet mozzarella|pizzatopping|parmesan",
+          "revet (hård ost|cheddar|mozzarella|texmex|pizzatopping)"
+        ]
+      ]
+    },
+    {
+      "id": "lasagne",
+      "navn": "Lasagne",
+      "tid": 75,
+      "type": "okse",
+      "tags": [
+        "italiensk",
+        "børnevenlig"
+      ],
+      "ing": [
+        [
+          "Hakket oksekød",
+          500,
+          "g",
+          "hakket oksekød|hakket okse|oksekød 8|oksekød 14|oksekød 15",
+          "hakket kødkvæg|hakket oksekød|hakket dansk okse"
+        ],
+        [
+          "Lasagneplader",
+          250,
+          "g",
+          "lasagne|-færdig",
+          "lasagneplader"
+        ],
+        [
+          "Hakkede tomater",
+          800,
+          "g",
+          "hakkede tomater|flåede tomater",
+          "^hakkede tomater$"
+        ],
+        [
+          "Mælk",
+          500,
+          "ml",
+          "=mælk|letmælk|minimælk|sødmælk|skummetmælk|-kakao",
+          "^(letmælk|minimælk)"
+        ],
+        [
+          "Smør",
+          50,
+          "g",
+          "=smør|-smørbar",
+          "^smør$|^lurpak smør$"
+        ],
+        [
+          "Hvedemel",
+          50,
+          "g",
+          "hvedemel|=mel",
+          "hvedemel",
+          "basis"
+        ],
+        [
+          "Revet ost",
+          200,
+          "g",
+          "revet ost|revet mozzarella|pizzatopping|parmesan",
+          "revet (hård ost|cheddar|mozzarella|texmex|pizzatopping)"
+        ],
+        [
+          "Løg",
+          1,
+          "stk",
+          "=løg|gule løg",
+          "^løg$"
+        ]
+      ]
+    },
+    {
+      "id": "kyllingkarry",
+      "navn": "Kylling i karry med ris",
+      "tid": 35,
+      "type": "kylling",
+      "tags": [
+        "dansk",
+        "børnevenlig"
+      ],
+      "ing": [
+        [
+          "Kyllingebryst/-lår",
+          600,
+          "g",
+          "kyllingebryst*|kyllingeinderfilet|kyllingelår*|kyllingefilet",
+          "^kyllingebryst|kyllingeinderfilet"
+        ],
+        [
+          "Madlavningsfløde",
+          250,
+          "ml",
+          "madlavningsfløde|cremefine|kokosmælk",
+          "madlavningsfløde|cremefine"
+        ],
+        [
+          "Løg",
+          1,
+          "stk",
+          "=løg|gule løg",
+          "^løg$"
+        ],
+        [
+          "Æble",
+          1,
+          "stk",
+          "=æbler|danske æbler|æble",
+          "^(danske )?æbler"
+        ],
+        [
+          "Karry",
+          1,
+          "stk",
+          "karry|-sild|-salat",
+          "^karry (madras|pulver)|^garam masala|^karry$"
+        ],
+        [
+          "Ris",
+          400,
+          "g",
+          "basmati*|jasminris|langkornet ris|langkornede ris|ris i kogepose|-cuisine|-grød",
+          "basmati ris"
+        ]
+      ]
+    },
+    {
+      "id": "wok",
+      "navn": "Wok med kylling og grøntsager",
+      "tid": 25,
+      "type": "kylling",
+      "tags": [
+        "asiatisk",
+        "hurtig"
+      ],
+      "ing": [
+        [
+          "Kyllingebryst",
+          500,
+          "g",
+          "kyllingebryst*|kyllingeinderfilet|kyllingestrimler|kyllingefilet",
+          "kyllingebryst|kyllingestrimler"
+        ],
+        [
+          "Wokgrøntsager",
+          750,
+          "g",
+          "wokgrønt*|grøntsagsblanding|wokmix",
+          "wokblanding|wok blanding"
+        ],
+        [
+          "Nudler",
+          250,
+          "g",
+          "nudler|-suppe",
+          "^nudler \\(|^nudler$|fuldkornsnudler|risnudler"
+        ],
+        [
+          "Soja",
+          1,
+          "stk",
+          "soja",
+          "sojasauce"
+        ],
+        [
+          "Hvidløg",
+          1,
+          "stk",
+          "=hvidløg",
+          "hvidløg i net"
+        ]
+      ]
+    },
+    {
+      "id": "frikadeller",
+      "navn": "Frikadeller med kartofler og sovs",
+      "tid": 50,
+      "type": "gris",
+      "tags": [
+        "dansk",
+        "børnevenlig"
+      ],
+      "ing": [
+        [
+          "Hakket grise-/kalvekød",
+          500,
+          "g",
+          "hakket grise*|hakket svin|grise- og kalv|hakket kalv",
+          "hakket.*(gris|svin|kalv)"
+        ],
+        [
+          "Æg",
+          1,
+          "stk",
+          "=æg|skrabeæg|frilandsæg|økologiske æg",
+          "skrabeæg|^æg$"
+        ],
+        [
+          "Kartofler",
+          1000,
+          "g",
+          "kartof*|-chips|-mos|-pommes",
+          "^(økologiske |øko\\. |samsø |skrælle |bage)?kartofler$"
+        ],
+        [
+          "Løg",
+          1,
+          "stk",
+          "=løg|gule løg",
+          "^løg$"
+        ],
+        [
+          "Mælk",
+          100,
+          "ml",
+          "=mælk|letmælk|minimælk|sødmælk",
+          "^(letmælk|minimælk)",
+          "basis"
+        ],
+        [
+          "Rødkål",
+          400,
+          "g",
+          "rødkål",
+          "rødkål"
+        ]
+      ]
+    },
+    {
+      "id": "bolleikarry",
+      "navn": "Boller i karry",
+      "tid": 50,
+      "type": "gris",
+      "tags": [
+        "dansk",
+        "børnevenlig"
+      ],
+      "ing": [
+        [
+          "Hakket svinekød",
+          500,
+          "g",
+          "hakket grise*|hakket svin|grise- og kalv",
+          "hakket.*(gris|svin)"
+        ],
+        [
+          "Æg",
+          1,
+          "stk",
+          "=æg|skrabeæg|frilandsæg",
+          "skrabeæg|^æg$"
+        ],
+        [
+          "Løg",
+          2,
+          "stk",
+          "=løg|gule løg",
+          "^løg$"
+        ],
+        [
+          "Porre",
+          1,
+          "stk",
+          "porre*",
+          "^porre"
+        ],
+        [
+          "Karry",
+          1,
+          "stk",
+          "karry|-sild|-salat",
+          "^karry (madras|pulver)|^garam masala|^karry$"
+        ],
+        [
+          "Ris",
+          400,
+          "g",
+          "basmati*|jasminris|langkornet ris|langkornede ris|ris i kogepose|-cuisine|-grød",
+          "basmati ris"
+        ]
+      ]
+    },
+    {
+      "id": "hakkeboef",
+      "navn": "Hakkebøf med bløde løg og kartofler",
+      "tid": 35,
+      "type": "okse",
+      "tags": [
+        "dansk"
+      ],
+      "ing": [
+        [
+          "Hakket oksekød",
+          500,
+          "g",
+          "hakket oksekød|hakket okse|oksekød 8|oksekød 14|oksekød 15",
+          "hakket kødkvæg|hakket oksekød|hakket dansk okse"
+        ],
+        [
+          "Løg",
+          3,
+          "stk",
+          "=løg|gule løg",
+          "^løg$"
+        ],
+        [
+          "Kartofler",
+          1000,
+          "g",
+          "kartof*|-chips|-mos|-pommes",
+          "^(økologiske |øko\\. |samsø |skrælle |bage)?kartofler$"
+        ],
+        [
+          "Bønner/ærter (frost)",
+          400,
+          "g",
+          "haricots|grønne bønner|ærter",
+          "^haricots|^(grønne )?ærter"
+        ]
+      ]
+    },
+    {
+      "id": "tacos",
+      "navn": "Tacos",
+      "tid": 30,
+      "type": "okse",
+      "tags": [
+        "mexicansk",
+        "børnevenlig",
+        "fredag"
+      ],
+      "ing": [
+        [
+          "Hakket oksekød",
+          500,
+          "g",
+          "hakket oksekød|hakket okse|oksekød 8|oksekød 14|oksekød 15",
+          "hakket kødkvæg|hakket oksekød|hakket dansk okse"
+        ],
+        [
+          "Tortillas/tacoskaller",
+          1,
+          "stk",
+          "tortilla*|taco shells|tacoskaller",
+          "tortillas hvede|tortilla, medium|fuldkornstortillas"
+        ],
+        [
+          "Taco-krydderi",
+          1,
+          "stk",
+          "taco|santa maria krydderi",
+          "taco spice|taco"
+        ],
+        [
+          "Agurk",
+          1,
+          "stk",
+          "agurk|-salat",
+          "^agurk"
+        ],
+        [
+          "Tomater",
+          4,
+          "stk",
+          "=tomater|cherrytomater|snacktomater|-hakkede|-flåede",
+          "^tomater"
+        ],
+        [
+          "Iceberg",
+          1,
+          "stk",
+          "iceberg|salathoved",
+          "iceberg"
+        ],
+        [
+          "Revet ost",
+          150,
+          "g",
+          "revet ost|revet mozzarella|pizzatopping|cheddar",
+          "revet (hård ost|cheddar|mozzarella|texmex|pizzatopping)"
+        ]
+      ]
+    },
+    {
+      "id": "laks",
+      "navn": "Ovnbagt laks med kartofler og broccoli",
+      "tid": 35,
+      "type": "fisk",
+      "tags": [
+        "sund"
+      ],
+      "ing": [
+        [
+          "Laksefilet",
+          500,
+          "g",
+          "laksefilet*|laks|-røget|-gravad|-varmrøget|-indbagt|-salat",
+          "^laksefilet(er)?$|^laksefilet \\("
+        ],
+        [
+          "Kartofler",
+          1000,
+          "g",
+          "kartof*|-chips|-mos|-pommes",
+          "^(økologiske |øko\\. |samsø |skrælle |bage)?kartofler$"
+        ],
+        [
+          "Broccoli",
+          2,
+          "stk",
+          "broccoli|-ris|-blomkål",
+          "^broccoli$"
+        ],
+        [
+          "Citron",
+          1,
+          "stk",
+          "citron*",
+          "^(øko\\. )?citron(er)?$"
+        ]
+      ]
+    },
+    {
+      "id": "flaesk",
+      "navn": "Stegt flæsk med persillesovs",
+      "tid": 45,
+      "type": "gris",
+      "tags": [
+        "dansk"
+      ],
+      "ing": [
+        [
+          "Stegeflæsk",
+          800,
+          "g",
+          "stegeflæsk|flæsk i skiver",
+          "stegeflæsk"
+        ],
+        [
+          "Kartofler",
+          1200,
+          "g",
+          "kartof*|-chips|-mos|-pommes",
+          "^(økologiske |øko\\. |samsø |skrælle |bage)?kartofler$"
+        ],
+        [
+          "Mælk",
+          500,
+          "ml",
+          "=mælk|letmælk|minimælk|sødmælk|-kakao",
+          "^(letmælk|minimælk)"
+        ],
+        [
+          "Persille",
+          1,
+          "stk",
+          "persille",
+          "^(øko\\. )?persille( bredbl\\.)?$"
+        ],
+        [
+          "Smør",
+          40,
+          "g",
+          "=smør|-smørbar",
+          "^smør$|^lurpak smør$",
+          "basis"
+        ],
+        [
+          "Hvedemel",
+          40,
+          "g",
+          "hvedemel",
+          "hvedemel",
+          "basis"
+        ]
+      ]
+    },
+    {
+      "id": "carbonara",
+      "navn": "Pasta carbonara",
+      "tid": 20,
+      "type": "gris",
+      "tags": [
+        "italiensk",
+        "hurtig"
+      ],
+      "ing": [
+        [
+          "Spaghetti",
+          500,
+          "g",
+          "spaghetti|-sauce",
+          "^spaghetti\\b"
+        ],
+        [
+          "Bacon i tern",
+          250,
+          "g",
+          "bacon*|-chips",
+          "^bacon (i )?tern"
+        ],
+        [
+          "Æg",
+          4,
+          "stk",
+          "=æg|skrabeæg|frilandsæg|økologiske æg",
+          "skrabeæg|^æg$"
+        ],
+        [
+          "Revet ost",
+          100,
+          "g",
+          "parmesan|grana padano|revet ost",
+          "^(parmesan|grana padano|revet hård ost)"
+        ]
+      ]
+    },
+    {
+      "id": "pestopasta",
+      "navn": "Pasta med pesto og kylling",
+      "tid": 20,
+      "type": "kylling",
+      "tags": [
+        "italiensk",
+        "hurtig"
+      ],
+      "ing": [
+        [
+          "Pasta",
+          500,
+          "g",
+          "pasta|penne|fusilli|farfalle|spaghetti|-sauce|-salat",
+          "^(penne|fusilli|farfalle|pasta)\\b(?!.*(salat|sauce|ret))"
+        ],
+        [
+          "Pesto",
+          1,
+          "stk",
+          "pesto",
+          "pesto"
+        ],
+        [
+          "Kyllingebryst",
+          400,
+          "g",
+          "kyllingebryst*|kyllingeinderfilet|kyllingestrimler|kyllingefilet",
+          "kyllingebryst|kyllingestrimler"
+        ],
+        [
+          "Cherrytomater",
+          250,
+          "g",
+          "cherrytomat*|snacktomat*",
+          "cherrytomat|snacktomat"
+        ],
+        [
+          "Revet ost",
+          50,
+          "g",
+          "parmesan|grana padano",
+          "^(parmesan|grana padano|revet hård ost)"
+        ]
+      ]
+    },
+    {
+      "id": "tomatsuppe",
+      "navn": "Tomatsuppe med brød",
+      "tid": 30,
+      "type": "vegetar",
+      "tags": [
+        "billig",
+        "suppe"
+      ],
+      "ing": [
+        [
+          "Hakkede tomater",
+          800,
+          "g",
+          "hakkede tomater|flåede tomater",
+          "^hakkede tomater$"
+        ],
+        [
+          "Løg",
+          2,
+          "stk",
+          "=løg|gule løg",
+          "^løg$"
+        ],
+        [
+          "Gulerødder",
+          300,
+          "g",
+          "gulerød",
+          "^gulerødder"
+        ],
+        [
+          "Bouillon",
+          1,
+          "stk",
+          "bouillon",
+          "grøntsagsbouillon"
+        ],
+        [
+          "Madlavningsfløde",
+          250,
+          "ml",
+          "madlavningsfløde|cremefine",
+          "madlavningsfløde|cremefine"
+        ],
+        [
+          "Brød",
+          1,
+          "stk",
+          "flutes|baguette|surdejsbrød|-hvidløg",
+          "flute|baguette"
+        ]
+      ]
+    },
+    {
+      "id": "porresuppe",
+      "navn": "Kartoffel-porresuppe med hvidløgsbrød",
+      "tid": 35,
+      "type": "vegetar",
+      "tags": [
+        "billig",
+        "suppe",
+        "dansk"
+      ],
+      "ing": [
+        [
+          "Kartofler",
+          800,
+          "g",
+          "kartof*|-chips|-mos|-pommes",
+          "^(økologiske |øko\\. |samsø |skrælle |bage)?kartofler$"
+        ],
+        [
+          "Porrer",
+          3,
+          "stk",
+          "porre*",
+          "^porre"
+        ],
+        [
+          "Bouillon",
+          1,
+          "stk",
+          "bouillon",
+          "grøntsagsbouillon"
+        ],
+        [
+          "Madlavningsfløde",
+          250,
+          "ml",
+          "madlavningsfløde|cremefine",
+          "madlavningsfløde|cremefine"
+        ],
+        [
+          "Bacon (valgfri)",
+          150,
+          "g",
+          "bacon*|-chips",
+          "^bacon (i )?tern"
+        ],
+        [
+          "Hvidløgsbrød/-baguette",
+          1,
+          "stk",
+          "hvidløgsbaguette|hvidløgsbrød|baguette med hvidløg|flutes med hvidløg",
+          "hvidløgsbaguette|hvidløgsbrød"
+        ]
+      ]
+    },
+    {
+      "id": "kikaertecurry",
+      "navn": "Kikærtecurry med spinat",
+      "tid": 30,
+      "type": "vegetar",
+      "tags": [
+        "indisk",
+        "billig"
+      ],
+      "ing": [
+        [
+          "Kikærter",
+          800,
+          "g",
+          "kikært*",
+          "kikærter"
+        ],
+        [
+          "Kokosmælk",
+          400,
+          "ml",
+          "kokosmælk",
+          "^kokosmælk$"
+        ],
+        [
+          "Hakkede tomater",
+          400,
+          "g",
+          "hakkede tomater|flåede tomater",
+          "^hakkede tomater$"
+        ],
+        [
+          "Løg",
+          1,
+          "stk",
+          "=løg|gule løg",
+          "^løg$"
+        ],
+        [
+          "Spinat",
+          300,
+          "g",
+          "spinat|-laks|-tærte|-flødesauce",
+          "spinat"
+        ],
+        [
+          "Karry",
+          1,
+          "stk",
+          "karry|garam|-sild|-salat",
+          "^karry (madras|pulver)|^garam masala|^karry$"
+        ],
+        [
+          "Ris",
+          400,
+          "g",
+          "basmati*|jasminris|langkornet ris|langkornede ris|ris i kogepose|-cuisine|-grød",
+          "basmati ris"
+        ]
+      ]
+    },
+    {
+      "id": "shakshuka",
+      "navn": "Shakshuka med brød",
+      "tid": 25,
+      "type": "vegetar",
+      "tags": [
+        "hurtig",
+        "billig"
+      ],
+      "ing": [
+        [
+          "Æg",
+          8,
+          "stk",
+          "=æg|skrabeæg|frilandsæg|økologiske æg",
+          "skrabeæg|^æg$"
+        ],
+        [
+          "Hakkede tomater",
+          800,
+          "g",
+          "hakkede tomater|flåede tomater",
+          "^hakkede tomater$"
+        ],
+        [
+          "Peberfrugt",
+          2,
+          "stk",
+          "peberfrugt",
+          "^(rød |grøn |gul )?peberfrugt(er)?( mix| rød| grøn)?$"
+        ],
+        [
+          "Løg",
+          1,
+          "stk",
+          "=løg|gule løg",
+          "^løg$"
+        ],
+        [
+          "Feta",
+          150,
+          "g",
+          "feta|salatost",
+          "^feta|^salatost"
+        ],
+        [
+          "Brød",
+          1,
+          "stk",
+          "flutes|baguette|surdejsbrød|pitabrød|-hvidløg",
+          "flute|baguette|pitabrød"
+        ]
+      ]
+    },
+    {
+      "id": "omelet",
+      "navn": "Æggekage med bacon og rugbrød",
+      "tid": 20,
+      "type": "gris",
+      "tags": [
+        "dansk",
+        "hurtig",
+        "billig"
+      ],
+      "ing": [
+        [
+          "Æg",
+          8,
+          "stk",
+          "=æg|skrabeæg|frilandsæg|økologiske æg",
+          "skrabeæg|^æg$"
+        ],
+        [
+          "Bacon i skiver",
+          200,
+          "g",
+          "bacon*|-chips",
+          "^bacon( i skiver)?$|^bacon skiver"
+        ],
+        [
+          "Tomater",
+          4,
+          "stk",
+          "=tomater|cherrytomater|snacktomater|-hakkede|-flåede",
+          "^tomater"
+        ],
+        [
+          "Purløg",
+          1,
+          "stk",
+          "purløg",
+          "purløg"
+        ],
+        [
+          "Rugbrød",
+          1,
+          "stk",
+          "rugbrød",
+          "rugbrød$"
+        ]
+      ]
+    },
+    {
+      "id": "pizza",
+      "navn": "Hjemmelavet pizza",
+      "tid": 40,
+      "type": "gris",
+      "tags": [
+        "fredag",
+        "børnevenlig"
+      ],
+      "ing": [
+        [
+          "Pizzadej/-bund",
+          2,
+          "stk",
+          "pizzadej|pizzabund*",
+          "pizzadej|pizzabund"
+        ],
+        [
+          "Tomatsauce/hakkede tomater",
+          400,
+          "g",
+          "pizzasauce|hakkede tomater",
+          "pizzasauce|^hakkede tomater$"
+        ],
+        [
+          "Revet mozzarella",
+          250,
+          "g",
+          "revet mozzarella|pizzatopping|=mozzarella",
+          "revet (mozzarella|pizzatopping)"
+        ],
+        [
+          "Skinke/pepperoni",
+          150,
+          "g",
+          "pepperoni|hamburgerryg|skinke*|-pålæg",
+          "^pepperoni|^hamburgerryg"
+        ],
+        [
+          "Champignon",
+          250,
+          "g",
+          "champignon*|svampe",
+          "^(øko\\. )?champignon$|^champignon"
+        ]
+      ]
+    },
+    {
+      "id": "burger",
+      "navn": "Burgere",
+      "tid": 30,
+      "type": "okse",
+      "tags": [
+        "fredag",
+        "børnevenlig"
+      ],
+      "ing": [
+        [
+          "Hakket oksekød",
+          500,
+          "g",
+          "hakket oksekød|hakket okse|oksekød 8|oksekød 14|oksekød 15|burgerbøf*",
+          "hakket kødkvæg|hakket oksekød|hakket dansk okse"
+        ],
+        [
+          "Burgerboller",
+          1,
+          "stk",
+          "burgerboller|briochebolle*|burger boller",
+          "burgerboller|brioche burgerb"
+        ],
+        [
+          "Tomater",
+          3,
+          "stk",
+          "=tomater|-hakkede|-flåede",
+          "^tomater"
+        ],
+        [
+          "Iceberg",
+          1,
+          "stk",
+          "iceberg|salathoved",
+          "iceberg"
+        ],
+        [
+          "Cheddar i skiver",
+          150,
+          "g",
+          "cheddar|burgerost|skiveost",
+          "^cheddar( skiver| i skiver)?$|^skiveost"
+        ],
+        [
+          "Pommes frites (frost)",
+          750,
+          "g",
+          "pommes*|ovnfritter|-chips",
+          "^pommes frites$"
+        ]
+      ]
+    },
+    {
+      "id": "gullasch",
+      "navn": "Gullasch med kartoffelmos",
+      "tid": 120,
+      "type": "okse",
+      "tags": [
+        "gryderet",
+        "weekend"
+      ],
+      "ing": [
+        [
+          "Oksekød i tern/gullasch",
+          700,
+          "g",
+          "gullasch|oksekød i tern|grydesteg|tykkam|culotte",
+          "^(ungkvæg|oksekød) i tern|^gullasch$"
+        ],
+        [
+          "Løg",
+          3,
+          "stk",
+          "=løg|gule løg",
+          "^løg$"
+        ],
+        [
+          "Peberfrugt",
+          2,
+          "stk",
+          "peberfrugt",
+          "^(rød |grøn |gul )?peberfrugt(er)?( mix| rød| grøn)?$"
+        ],
+        [
+          "Hakkede tomater",
+          400,
+          "g",
+          "hakkede tomater|flåede tomater",
+          "^hakkede tomater$"
+        ],
+        [
+          "Paprika",
+          1,
+          "stk",
+          "paprika|-chips|-gryde",
+          "paprika"
+        ],
+        [
+          "Kartofler",
+          1200,
+          "g",
+          "kartof*|-chips|-pommes",
+          "^(økologiske |øko\\. |samsø |skrælle |bage)?kartofler$"
+        ],
+        [
+          "Mælk",
+          200,
+          "ml",
+          "=mælk|letmælk|minimælk|sødmælk|-kakao",
+          "^(letmælk|minimælk)",
+          "basis"
+        ]
+      ]
+    },
+    {
+      "id": "mørbrad",
+      "navn": "Mørbradgryde med ris",
+      "tid": 40,
+      "type": "gris",
+      "tags": [
+        "dansk",
+        "gryderet"
+      ],
+      "ing": [
+        [
+          "Svinemørbrad",
+          600,
+          "g",
+          "mørbrad*|svinemørbrad",
+          "^mørbrad\\b(?!.*creme)|^filet ala mørbrad"
+        ],
+        [
+          "Champignon",
+          250,
+          "g",
+          "champignon*|svampe",
+          "^(øko\\. )?champignon$|^champignon"
+        ],
+        [
+          "Madlavningsfløde",
+          250,
+          "ml",
+          "madlavningsfløde|cremefine|fløde",
+          "madlavningsfløde|cremefine"
+        ],
+        [
+          "Løg",
+          1,
+          "stk",
+          "=løg|gule løg",
+          "^løg$"
+        ],
+        [
+          "Ris",
+          400,
+          "g",
+          "basmati*|jasminris|langkornet ris|langkornede ris|ris i kogepose|-cuisine|-grød",
+          "basmati ris"
+        ]
+      ]
+    },
+    {
+      "id": "fiskefrikadeller",
+      "navn": "Fiskefrikadeller med kartofler og remoulade",
+      "tid": 25,
+      "type": "fisk",
+      "tags": [
+        "dansk",
+        "hurtig"
+      ],
+      "ing": [
+        [
+          "Fiskefrikadeller",
+          600,
+          "g",
+          "fiskefrikadelle*",
+          "fiskefrikadeller"
+        ],
+        [
+          "Kartofler",
+          1000,
+          "g",
+          "kartof*|-chips|-mos|-pommes",
+          "^(økologiske |øko\\. |samsø |skrælle |bage)?kartofler$"
+        ],
+        [
+          "Remoulade",
+          1,
+          "stk",
+          "remoulade",
+          "remoulade"
+        ],
+        [
+          "Gulerødder",
+          500,
+          "g",
+          "gulerød",
+          "^gulerødder"
+        ]
+      ]
+    },
+    {
+      "id": "panerede",
+      "navn": "Panerede fiskefileter med kartofler",
+      "tid": 30,
+      "type": "fisk",
+      "tags": [
+        "dansk",
+        "børnevenlig"
+      ],
+      "ing": [
+        [
+          "Panerede fiskefileter",
+          600,
+          "g",
+          "panerede fisk*|fiskefileter|rødspættefilet*|fiskefilet*",
+          "panerede|rødspætte"
+        ],
+        [
+          "Kartofler",
+          1000,
+          "g",
+          "kartof*|-chips|-mos|-pommes",
+          "^(økologiske |øko\\. |samsø |skrælle |bage)?kartofler$"
+        ],
+        [
+          "Remoulade",
+          1,
+          "stk",
+          "remoulade",
+          "remoulade"
+        ],
+        [
+          "Citron",
+          1,
+          "stk",
+          "citron*",
+          "^(øko\\. )?citron(er)?$"
+        ],
+        [
+          "Ærter (frost)",
+          400,
+          "g",
+          "ærter|-snack",
+          "^(grønne )?ærter"
+        ]
+      ]
+    },
+    {
+      "id": "kyllingeoven",
+      "navn": "Kyllingelår i ovn med rodfrugter",
+      "tid": 60,
+      "type": "kylling",
+      "tags": [
+        "dansk",
+        "billig"
+      ],
+      "ing": [
+        [
+          "Kyllingelår/-overlår",
+          1200,
+          "g",
+          "kyllingelår*|kyllingeoverlår|kyllingeunderlår|hel kylling",
+          "kyllingelår|overlår|underlår"
+        ],
+        [
+          "Kartofler",
+          800,
+          "g",
+          "kartof*|-chips|-mos|-pommes",
+          "^(økologiske |øko\\. |samsø |skrælle |bage)?kartofler$"
+        ],
+        [
+          "Gulerødder",
+          500,
+          "g",
+          "gulerød",
+          "^gulerødder"
+        ],
+        [
+          "Rødløg",
+          2,
+          "stk",
+          "rødløg|=løg",
+          "rødløg|^løg$"
+        ]
+      ]
+    },
+    {
+      "id": "risotto",
+      "navn": "Svamperisotto",
+      "tid": 40,
+      "type": "vegetar",
+      "tags": [
+        "italiensk"
+      ],
+      "ing": [
+        [
+          "Risottoris",
+          350,
+          "g",
+          "risotto|arborio",
+          "^risotto ?ris|^arborio"
+        ],
+        [
+          "Champignon",
+          400,
+          "g",
+          "champignon*|svampe",
+          "^(øko\\. )?champignon$|^champignon"
+        ],
+        [
+          "Løg",
+          1,
+          "stk",
+          "=løg|gule løg",
+          "^løg$"
+        ],
+        [
+          "Bouillon",
+          1,
+          "stk",
+          "bouillon",
+          "grøntsagsbouillon"
+        ],
+        [
+          "Revet ost",
+          80,
+          "g",
+          "parmesan|grana padano",
+          "^(parmesan|grana padano|revet hård ost)"
+        ]
+      ]
+    },
+    {
+      "id": "grøntsagslasagne",
+      "navn": "Grøntsagslasagne",
+      "tid": 70,
+      "type": "vegetar",
+      "tags": [
+        "italiensk"
+      ],
+      "ing": [
+        [
+          "Lasagneplader",
+          250,
+          "g",
+          "lasagne|-færdig",
+          "lasagneplader"
+        ],
+        [
+          "Squash",
+          2,
+          "stk",
+          "squash",
+          "^squash"
+        ],
+        [
+          "Hakkede tomater",
+          800,
+          "g",
+          "hakkede tomater|flåede tomater",
+          "^hakkede tomater$"
+        ],
+        [
+          "Spinat",
+          300,
+          "g",
+          "spinat|-laks|-tærte|-flødesauce",
+          "spinat"
+        ],
+        [
+          "Hytteost/ricotta",
+          400,
+          "g",
+          "hytteost|ricotta",
+          "hytteost"
+        ],
+        [
+          "Revet ost",
+          200,
+          "g",
+          "revet ost|revet mozzarella|pizzatopping",
+          "revet (hård ost|cheddar|mozzarella|texmex|pizzatopping)"
+        ]
+      ]
+    },
+    {
+      "id": "medister",
+      "navn": "Medister med kartofler og rødkål",
+      "tid": 40,
+      "type": "gris",
+      "tags": [
+        "dansk",
+        "billig"
+      ],
+      "ing": [
+        [
+          "Medister",
+          800,
+          "g",
+          "medister*",
+          "medister"
+        ],
+        [
+          "Kartofler",
+          1200,
+          "g",
+          "kartof*|-chips|-mos|-pommes",
+          "^(økologiske |øko\\. |samsø |skrælle |bage)?kartofler$"
+        ],
+        [
+          "Rødkål",
+          400,
+          "g",
+          "rødkål",
+          "rødkål"
+        ]
+      ]
+    },
+    {
+      "id": "pastasalat",
+      "navn": "Pastasalat med kylling",
+      "tid": 25,
+      "type": "kylling",
+      "tags": [
+        "madpakke",
+        "hurtig"
+      ],
+      "ing": [
+        [
+          "Pasta",
+          400,
+          "g",
+          "pasta|penne|fusilli|farfalle|-sauce|-salat",
+          "^(penne|fusilli|farfalle|pasta)\\b(?!.*(salat|sauce|ret))"
+        ],
+        [
+          "Kyllingebryst",
+          400,
+          "g",
+          "kyllingebryst*|kyllingeinderfilet|kyllingestrimler|kyllingefilet",
+          "kyllingebryst|kyllingestrimler"
+        ],
+        [
+          "Agurk",
+          1,
+          "stk",
+          "agurk|-salat",
+          "^agurk"
+        ],
+        [
+          "Cherrytomater",
+          250,
+          "g",
+          "cherrytomat*|snacktomat*",
+          "cherrytomat|snacktomat"
+        ],
+        [
+          "Majs",
+          300,
+          "g",
+          "=majs|-chips",
+          "^majs\\b|^majskolber"
+        ]
+      ]
+    },
+    {
+      "id": "grød",
+      "navn": "Risengrød",
+      "tid": 50,
+      "type": "vegetar",
+      "tags": [
+        "dansk",
+        "billig",
+        "jul"
+      ],
+      "ing": [
+        [
+          "Grødris",
+          250,
+          "g",
+          "grødris",
+          "grødris"
+        ],
+        [
+          "Sødmælk",
+          1500,
+          "ml",
+          "sødmælk|=mælk|letmælk",
+          "^sødmælk \\d|^sødmælk$"
+        ],
+        [
+          "Kanel",
+          1,
+          "stk",
+          "kanel",
+          "kanel",
+          "basis"
+        ],
+        [
+          "Smør",
+          50,
+          "g",
+          "=smør|-smørbar",
+          "^smør$|^lurpak smør$",
+          "basis"
+        ]
+      ],
+      "maaltid": "andet"
+    },
+    {
+      "id": "f-leverpostej",
+      "navn": "Rugbrød med leverpostej og agurk",
+      "tid": 5,
+      "type": "frokost",
+      "maaltid": "frokost",
+      "tags": [
+        "frokost",
+        "madpakke"
+      ],
+      "ing": [
+        [
+          "Rugbrød",
+          1,
+          "stk",
+          "rugbrød|-julens|-chips",
+          "rugbrød$"
+        ],
+        [
+          "Leverpostej",
+          250,
+          "g",
+          "leverpostej|=postej|grovhakket postej",
+          "leverpostej|^grovhakket postej"
+        ],
+        [
+          "Agurk",
+          1,
+          "stk",
+          "=agurk|økologisk agurk",
+          "^(øko\\. )?agurk$"
+        ],
+        [
+          "Rødbeder (glas)",
+          1,
+          "stk",
+          "rødbeder|-chips",
+          "rødbeder (skiver|i skiver)|^rødbeder$|syltede rødbeder"
+        ]
+      ]
+    },
+    {
+      "id": "f-tunsalat",
+      "navn": "Tunsalat på rugbrød",
+      "tid": 10,
+      "type": "frokost",
+      "maaltid": "frokost",
+      "tags": [
+        "frokost",
+        "madpakke",
+        "protein"
+      ],
+      "ing": [
+        [
+          "Rugbrød",
+          1,
+          "stk",
+          "rugbrød|-julens|-chips",
+          "rugbrød$"
+        ],
+        [
+          "Tun i vand",
+          370,
+          "g",
+          "tun i vand|tun i olie|tunfisk|=tun|-salat|-steak|-bøf",
+          "^tun (i vand|i olie|stykker)|^tunfisk"
+        ],
+        [
+          "Mayonnaise / skyr",
+          150,
+          "g",
+          "mayonnaise|=skyr|-hvidløg",
+          "^mayonnaise|^skyr naturel|^skyr \\(|^skyr$"
+        ],
+        [
+          "Rødløg",
+          1,
+          "stk",
+          "rødløg",
+          "^rødløg"
+        ],
+        [
+          "Majs",
+          150,
+          "g",
+          "=majs|søde majs|-chips",
+          "^majs\\b"
+        ]
+      ]
+    },
+    {
+      "id": "f-aeggesalat",
+      "navn": "Æggesalat på rugbrød",
+      "tid": 15,
+      "type": "frokost",
+      "maaltid": "frokost",
+      "tags": [
+        "frokost",
+        "madpakke",
+        "billig"
+      ],
+      "ing": [
+        [
+          "Rugbrød",
+          1,
+          "stk",
+          "rugbrød|-julens|-chips",
+          "rugbrød$"
+        ],
+        [
+          "Æg",
+          8,
+          "stk",
+          "=æg|skrabeæg|frilandsæg|økologiske æg",
+          "^skrabeæg"
+        ],
+        [
+          "Mayonnaise / skyr",
+          150,
+          "g",
+          "mayonnaise|=skyr|-hvidløg",
+          "^mayonnaise|^skyr naturel|^skyr \\(|^skyr$"
+        ],
+        [
+          "Purløg",
+          1,
+          "stk",
+          "purløg",
+          "^purløg"
+        ],
+        [
+          "Karry",
+          1,
+          "stk",
+          "karry|-sild|-salat",
+          "^karry (madras|pulver)|^karry$",
+          "basis"
+        ]
+      ]
+    },
+    {
+      "id": "f-paalaeg",
+      "navn": "Rugbrød med pålæg og ost",
+      "tid": 5,
+      "type": "frokost",
+      "maaltid": "frokost",
+      "tags": [
+        "frokost",
+        "madpakke"
+      ],
+      "ing": [
+        [
+          "Rugbrød",
+          1,
+          "stk",
+          "rugbrød|-julens|-chips",
+          "rugbrød$"
+        ],
+        [
+          "Pålæg (spegepølse/hamburgerryg)",
+          200,
+          "g",
+          "spegepølse|hamburgerryg|rullepølse|kyllingebryst pålæg|-net",
+          "^spegepølse|^hamburgerryg|^rullepølse"
+        ],
+        [
+          "Skiveost",
+          200,
+          "g",
+          "skiveost|=ost i skiver|-mayo",
+          "^skiveost"
+        ],
+        [
+          "Tomater",
+          3,
+          "stk",
+          "=tomater|-hakkede|-flåede",
+          "^tomater"
+        ]
+      ]
+    },
+    {
+      "id": "f-hoensesalat",
+      "navn": "Hønsesalat på rugbrød",
+      "tid": 25,
+      "type": "frokost",
+      "maaltid": "frokost",
+      "tags": [
+        "frokost",
+        "madpakke",
+        "meal prep"
+      ],
+      "ing": [
+        [
+          "Rugbrød",
+          1,
+          "stk",
+          "rugbrød|-julens|-chips",
+          "rugbrød$"
+        ],
+        [
+          "Kyllingebryst",
+          400,
+          "g",
+          "kyllingebryst*|kyllingeinderfilet|kyllingefilet",
+          "^kyllingebryst"
+        ],
+        [
+          "Mayonnaise / skyr",
+          150,
+          "g",
+          "mayonnaise|=skyr|-hvidløg",
+          "^mayonnaise|^skyr naturel|^skyr \\(|^skyr$"
+        ],
+        [
+          "Champignon (dåse)",
+          1,
+          "stk",
+          "champignon*",
+          "^champignon"
+        ],
+        [
+          "Bacon (sprød)",
+          100,
+          "g",
+          "bacon*|-chips|-postej",
+          "^bacon( i skiver| i tern)?$|^bacon tern"
+        ]
+      ]
+    }
+  ]
+}
