@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:48+00:00",
+ "updated": "2026-12-26T11:16+00:00",
  "week": "2026-W52",
  "chains": {
   "netto": {
@@ -61,19 +61,19 @@
  },
  "history_weeks": 5,
  "counts": {
-  "netto": 260,
-  "foetex": 766,
-  "bilka": 571,
-  "rema": 224,
-  "lidl": 412,
-  "coop365": 271,
-  "kvickly": 435,
-  "superbrugsen": 230,
-  "brugsen": 63,
-  "meny": 323,
-  "spar": 211,
+  "netto": 188,
+  "foetex": 412,
+  "bilka": 375,
+  "rema": 157,
+  "lidl": 481,
+  "coop365": 252,
+  "kvickly": 206,
+  "superbrugsen": 181,
+  "brugsen": 69,
+  "meny": 170,
+  "spar": 112,
   "lovbjerg": 0,
-  "minkobmand": 177,
-  "abc": 310
+  "minkobmand": 86,
+  "abc": 404
  }
 }
